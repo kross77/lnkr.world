@@ -1,0 +1,30 @@
+# Uncomment the next line to define a global platform for your project
+platform :ios, '15.4'
+
+target 'DigitCards' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+  # Pods for DigitCards
+  pod 'Firebase/Core',                  '~> 11.4'
+  # Аналитика (при желании)
+  pod 'Firebase/Analytics',             '~> 11.4'
+  pod 'FirebaseAI',                     '~> 11.4'
+  pod 'Firebase/Crashlytics',           '~> 11.4'
+  pod 'Firebase/AppDistribution',       '~> 11.4'
+  pod 'Roboflow'
+
+  pod 'GoogleMaps',                     '~> 7.3.0'
+#   app check
+    pod 'Firebase/AppCheck',              '~> 11.4'
+
+
+  target 'DigitCardsTests' do
+    inherit! :search_paths
+    # Pods for testing
+  end
+
+  target 'DigitCardsUITests' do
+    # Pods for testing
+  end
+
+end

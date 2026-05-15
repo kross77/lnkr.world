@@ -1,0 +1,9 @@
+# Do not track nested Git metadata (no submodules / nested repos)
+**/.git
+
+# macOS
+.DS_Store
+
+# Dependencies (some subfolders have no root .gitignore)
+node_modules/
+**/Pods/

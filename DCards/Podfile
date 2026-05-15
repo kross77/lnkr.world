@@ -1,0 +1,65 @@
+# Resolve react_native_pods.rb with node to allow for hoisting
+require Pod::Executable.execute_command('node', ['-p',
+  'require.resolve(
+    "react-native/scripts/react_native_pods.rb",
+    {paths: [process.argv[1]]},
+  )', __dir__]).strip
+
+platform :ios, min_ios_version_supported
+prepare_react_native_project!
+use_modular_headers!
+
+# Ensure static frameworks by default (good for RN Firebase)
+linkage = (ENV['USE_FRAMEWORKS'] || 'static')
+Pod::UI.puts "Configuring Pods with #{linkage}ally linked Frameworks".green
+  use_frameworks! :linkage => linkage.to_sym
+
+target 'DCards' do
+  config = use_native_modules!
+
+  use_react_native!(
+    :path => config[:reactNativePath],
+    # An absolute path to your application root.
+    :app_path => "#{Pod::Config.instance.installation_root}/.."
+  )
+
+  post_install do |installer|
+
+     installer.pods_project.targets.each do |target|
+                 if target.name == 'RNWorklets'
+                   target.build_configurations.each do |config|
+                     # Add compiler flags
+                     config.build_settings['OTHER_CFLAGS'] ||= ['$(inherited)', '-DRCT_NEW_ARCH_ENABLED=1']
+
+                     # Add header search paths
+                     config.build_settings['HEADER_SEARCH_PATHS'] ||= ['$(inherited)', '"$(PODS_ROOT)/boost"']
+
+                     # Add other flags for C++
+                     config.build_settings['OTHER_CPLUSPLUSFLAGS'] ||= [
+                       '$(inherited)',
+                       '-DFOLLY_NO_CONFIG',
+                       '-DFOLLY_MOBILE=1',
+                       '-DFOLLY_USE_LIBCPP=1'
+                     ]
+
+                     # Set C++ language standard
+                     config.build_settings['CLANG_CXX_LANGUAGE_STANDARD'] = 'c++17'
+                 end
+          end
+      end
+
+    # https://github.com/facebook/react-native/blob/main/packages/react-native/scripts/react_native_pods.rb#L197-L202
+    react_native_post_install(
+      installer,
+      config[:reactNativePath],
+      :mac_catalyst_enabled => false,
+      # :ccache_enabled => true
+    )
+
+
+
+  end
+
+
+end
+

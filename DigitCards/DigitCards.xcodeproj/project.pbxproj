@@ -1,0 +1,792 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1F2DFAF5ACC3DBA66B5B0C36 /* Pods_DigitCards.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5207A3E78D819E9A25A0CC73 /* Pods_DigitCards.framework */; };
+		2BEB6FE12DF42404003DE32A /* GenerativeAI-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 2BEB6FE02DF42404003DE32A /* GenerativeAI-Info.plist */; };
+		2BEB6FFA2DF43024003DE32A /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 2BEB6FF92DF43024003DE32A /* GoogleService-Info.plist */; };
+		8A8CDCCB36898316A5845EF6 /* Pods_DigitCards_DigitCardsUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3E74E96F381123024A326188 /* Pods_DigitCards_DigitCardsUITests.framework */; };
+		C82E4160AECD2C30CFE6EC4D /* Pods_DigitCardsTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 933CD4D03E9B8F07B6FA7DCD /* Pods_DigitCardsTests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2BEB6FB42DF3A160003DE32A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2BEB6F9C2DF3A15F003DE32A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2BEB6FA32DF3A15F003DE32A;
+			remoteInfo = DigitCards;
+		};
+		2BEB6FBE2DF3A160003DE32A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2BEB6F9C2DF3A15F003DE32A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2BEB6FA32DF3A15F003DE32A;
+			remoteInfo = DigitCards;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2096A025308B9FA752F262BF /* Pods-DigitCards-DigitCardsUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DigitCards-DigitCardsUITests.release.xcconfig"; path = "Target Support Files/Pods-DigitCards-DigitCardsUITests/Pods-DigitCards-DigitCardsUITests.release.xcconfig"; sourceTree = "<group>"; };
+		2BEB6FA42DF3A15F003DE32A /* DigitCards.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DigitCards.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BEB6FB32DF3A160003DE32A /* DigitCardsTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DigitCardsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BEB6FBD2DF3A160003DE32A /* DigitCardsUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DigitCardsUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BEB6FE02DF42404003DE32A /* GenerativeAI-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GenerativeAI-Info.plist"; sourceTree = "<group>"; };
+		2BEB6FF92DF43024003DE32A /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		32262167B30EED6790FF06D3 /* Pods-DigitCards-DigitCardsUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DigitCards-DigitCardsUITests.debug.xcconfig"; path = "Target Support Files/Pods-DigitCards-DigitCardsUITests/Pods-DigitCards-DigitCardsUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		3E74E96F381123024A326188 /* Pods_DigitCards_DigitCardsUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_DigitCards_DigitCardsUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5207A3E78D819E9A25A0CC73 /* Pods_DigitCards.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_DigitCards.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		797BE2A046450D7D1514A543 /* Pods-DigitCardsTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DigitCardsTests.debug.xcconfig"; path = "Target Support Files/Pods-DigitCardsTests/Pods-DigitCardsTests.debug.xcconfig"; sourceTree = "<group>"; };
+		933CD4D03E9B8F07B6FA7DCD /* Pods_DigitCardsTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_DigitCardsTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		949BECFB7F2EC781A5A79A54 /* Pods-DigitCards.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DigitCards.release.xcconfig"; path = "Target Support Files/Pods-DigitCards/Pods-DigitCards.release.xcconfig"; sourceTree = "<group>"; };
+		B776BDF31D15C84B59442F67 /* Pods-DigitCardsTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DigitCardsTests.release.xcconfig"; path = "Target Support Files/Pods-DigitCardsTests/Pods-DigitCardsTests.release.xcconfig"; sourceTree = "<group>"; };
+		B9FA5BDDF55E6A3785BA0B0F /* Pods-DigitCards.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DigitCards.debug.xcconfig"; path = "Target Support Files/Pods-DigitCards/Pods-DigitCards.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2BEB6FA62DF3A15F003DE32A /* DigitCards */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DigitCards;
+			sourceTree = "<group>";
+		};
+		2BEB6FB62DF3A160003DE32A /* DigitCardsTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DigitCardsTests;
+			sourceTree = "<group>";
+		};
+		2BEB6FC02DF3A160003DE32A /* DigitCardsUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DigitCardsUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2BEB6FA12DF3A15F003DE32A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1F2DFAF5ACC3DBA66B5B0C36 /* Pods_DigitCards.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BEB6FB02DF3A160003DE32A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C82E4160AECD2C30CFE6EC4D /* Pods_DigitCardsTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BEB6FBA2DF3A160003DE32A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8A8CDCCB36898316A5845EF6 /* Pods_DigitCards_DigitCardsUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		07127A355BB2D9E05D91FEC1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				5207A3E78D819E9A25A0CC73 /* Pods_DigitCards.framework */,
+				3E74E96F381123024A326188 /* Pods_DigitCards_DigitCardsUITests.framework */,
+				933CD4D03E9B8F07B6FA7DCD /* Pods_DigitCardsTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2BEB6F9B2DF3A15F003DE32A = {
+			isa = PBXGroup;
+			children = (
+				2BEB6FF92DF43024003DE32A /* GoogleService-Info.plist */,
+				2BEB6FE02DF42404003DE32A /* GenerativeAI-Info.plist */,
+				2BEB6FA62DF3A15F003DE32A /* DigitCards */,
+				2BEB6FB62DF3A160003DE32A /* DigitCardsTests */,
+				2BEB6FC02DF3A160003DE32A /* DigitCardsUITests */,
+				2BEB6FA52DF3A15F003DE32A /* Products */,
+				61FA0C4DF81FB2E9956E3132 /* Pods */,
+				07127A355BB2D9E05D91FEC1 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		2BEB6FA52DF3A15F003DE32A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2BEB6FA42DF3A15F003DE32A /* DigitCards.app */,
+				2BEB6FB32DF3A160003DE32A /* DigitCardsTests.xctest */,
+				2BEB6FBD2DF3A160003DE32A /* DigitCardsUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		61FA0C4DF81FB2E9956E3132 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				B9FA5BDDF55E6A3785BA0B0F /* Pods-DigitCards.debug.xcconfig */,
+				949BECFB7F2EC781A5A79A54 /* Pods-DigitCards.release.xcconfig */,
+				32262167B30EED6790FF06D3 /* Pods-DigitCards-DigitCardsUITests.debug.xcconfig */,
+				2096A025308B9FA752F262BF /* Pods-DigitCards-DigitCardsUITests.release.xcconfig */,
+				797BE2A046450D7D1514A543 /* Pods-DigitCardsTests.debug.xcconfig */,
+				B776BDF31D15C84B59442F67 /* Pods-DigitCardsTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2BEB6FA32DF3A15F003DE32A /* DigitCards */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2BEB6FC72DF3A160003DE32A /* Build configuration list for PBXNativeTarget "DigitCards" */;
+			buildPhases = (
+				CC0E9F95116B7936A04A29E8 /* [CP] Check Pods Manifest.lock */,
+				2BEB6FA02DF3A15F003DE32A /* Sources */,
+				2BEB6FA12DF3A15F003DE32A /* Frameworks */,
+				2BEB6FA22DF3A15F003DE32A /* Resources */,
+				A2194A828B86C9D9589C44DD /* [CP] Embed Pods Frameworks */,
+				F66EBF760459235856F7A689 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2BEB6FA62DF3A15F003DE32A /* DigitCards */,
+			);
+			name = DigitCards;
+			productName = DigitCards;
+			productReference = 2BEB6FA42DF3A15F003DE32A /* DigitCards.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2BEB6FB22DF3A160003DE32A /* DigitCardsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2BEB6FCA2DF3A160003DE32A /* Build configuration list for PBXNativeTarget "DigitCardsTests" */;
+			buildPhases = (
+				583F2AD0C7DF9DA327FCAFC6 /* [CP] Check Pods Manifest.lock */,
+				2BEB6FAF2DF3A160003DE32A /* Sources */,
+				2BEB6FB02DF3A160003DE32A /* Frameworks */,
+				2BEB6FB12DF3A160003DE32A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2BEB6FB52DF3A160003DE32A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2BEB6FB62DF3A160003DE32A /* DigitCardsTests */,
+			);
+			name = DigitCardsTests;
+			productName = DigitCardsTests;
+			productReference = 2BEB6FB32DF3A160003DE32A /* DigitCardsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2BEB6FBC2DF3A160003DE32A /* DigitCardsUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2BEB6FCD2DF3A160003DE32A /* Build configuration list for PBXNativeTarget "DigitCardsUITests" */;
+			buildPhases = (
+				44529A0A4C30A50E64F96DAD /* [CP] Check Pods Manifest.lock */,
+				2BEB6FB92DF3A160003DE32A /* Sources */,
+				2BEB6FBA2DF3A160003DE32A /* Frameworks */,
+				2BEB6FBB2DF3A160003DE32A /* Resources */,
+				F58AA28EA3EE767A024567AE /* [CP] Embed Pods Frameworks */,
+				611E5AA6D25D6895B669FA97 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2BEB6FBF2DF3A160003DE32A /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2BEB6FC02DF3A160003DE32A /* DigitCardsUITests */,
+			);
+			name = DigitCardsUITests;
+			productName = DigitCardsUITests;
+			productReference = 2BEB6FBD2DF3A160003DE32A /* DigitCardsUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2BEB6F9C2DF3A15F003DE32A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					2BEB6FA32DF3A15F003DE32A = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					2BEB6FB22DF3A160003DE32A = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 2BEB6FA32DF3A15F003DE32A;
+					};
+					2BEB6FBC2DF3A160003DE32A = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 2BEB6FA32DF3A15F003DE32A;
+					};
+				};
+			};
+			buildConfigurationList = 2BEB6F9F2DF3A15F003DE32A /* Build configuration list for PBXProject "DigitCards" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2BEB6F9B2DF3A15F003DE32A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2BEB702B2DF46D39003DE32A /* XCRemoteSwiftPackageReference "opencv" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2BEB6FA52DF3A15F003DE32A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2BEB6FA32DF3A15F003DE32A /* DigitCards */,
+				2BEB6FB22DF3A160003DE32A /* DigitCardsTests */,
+				2BEB6FBC2DF3A160003DE32A /* DigitCardsUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2BEB6FA22DF3A15F003DE32A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2BEB6FE12DF42404003DE32A /* GenerativeAI-Info.plist in Resources */,
+				2BEB6FFA2DF43024003DE32A /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BEB6FB12DF3A160003DE32A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BEB6FBB2DF3A160003DE32A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		44529A0A4C30A50E64F96DAD /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-DigitCards-DigitCardsUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		583F2AD0C7DF9DA327FCAFC6 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-DigitCardsTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		611E5AA6D25D6895B669FA97 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-DigitCards-DigitCardsUITests/Pods-DigitCards-DigitCardsUITests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-DigitCards-DigitCardsUITests/Pods-DigitCards-DigitCardsUITests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-DigitCards-DigitCardsUITests/Pods-DigitCards-DigitCardsUITests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A2194A828B86C9D9589C44DD /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-DigitCards/Pods-DigitCards-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-DigitCards/Pods-DigitCards-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-DigitCards/Pods-DigitCards-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		CC0E9F95116B7936A04A29E8 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-DigitCards-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F58AA28EA3EE767A024567AE /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-DigitCards-DigitCardsUITests/Pods-DigitCards-DigitCardsUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-DigitCards-DigitCardsUITests/Pods-DigitCards-DigitCardsUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-DigitCards-DigitCardsUITests/Pods-DigitCards-DigitCardsUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F66EBF760459235856F7A689 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-DigitCards/Pods-DigitCards-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-DigitCards/Pods-DigitCards-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-DigitCards/Pods-DigitCards-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2BEB6FA02DF3A15F003DE32A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BEB6FAF2DF3A160003DE32A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BEB6FB92DF3A160003DE32A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2BEB6FB52DF3A160003DE32A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2BEB6FA32DF3A15F003DE32A /* DigitCards */;
+			targetProxy = 2BEB6FB42DF3A160003DE32A /* PBXContainerItemProxy */;
+		};
+		2BEB6FBF2DF3A160003DE32A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2BEB6FA32DF3A15F003DE32A /* DigitCards */;
+			targetProxy = 2BEB6FBE2DF3A160003DE32A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2BEB6FC52DF3A160003DE32A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 5R2RM4B4UP;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2BEB6FC62DF3A160003DE32A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 5R2RM4B4UP;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2BEB6FC82DF3A160003DE32A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B9FA5BDDF55E6A3785BA0B0F /* Pods-DigitCards.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5R2RM4B4UP;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Need camera access to scan visit cards";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = by.kross77.DigitCards;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2BEB6FC92DF3A160003DE32A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 949BECFB7F2EC781A5A79A54 /* Pods-DigitCards.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5R2RM4B4UP;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Need camera access to scan visit cards";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = by.kross77.DigitCards;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2BEB6FCB2DF3A160003DE32A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 797BE2A046450D7D1514A543 /* Pods-DigitCardsTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5R2RM4B4UP;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = by.kross77.DigitCardsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DigitCards.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DigitCards";
+			};
+			name = Debug;
+		};
+		2BEB6FCC2DF3A160003DE32A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B776BDF31D15C84B59442F67 /* Pods-DigitCardsTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5R2RM4B4UP;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = by.kross77.DigitCardsTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DigitCards.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DigitCards";
+			};
+			name = Release;
+		};
+		2BEB6FCE2DF3A160003DE32A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 32262167B30EED6790FF06D3 /* Pods-DigitCards-DigitCardsUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5R2RM4B4UP;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = by.kross77.DigitCardsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DigitCards;
+			};
+			name = Debug;
+		};
+		2BEB6FCF2DF3A160003DE32A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2096A025308B9FA752F262BF /* Pods-DigitCards-DigitCardsUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5R2RM4B4UP;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = by.kross77.DigitCardsUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DigitCards;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2BEB6F9F2DF3A15F003DE32A /* Build configuration list for PBXProject "DigitCards" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BEB6FC52DF3A160003DE32A /* Debug */,
+				2BEB6FC62DF3A160003DE32A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2BEB6FC72DF3A160003DE32A /* Build configuration list for PBXNativeTarget "DigitCards" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BEB6FC82DF3A160003DE32A /* Debug */,
+				2BEB6FC92DF3A160003DE32A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2BEB6FCA2DF3A160003DE32A /* Build configuration list for PBXNativeTarget "DigitCardsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BEB6FCB2DF3A160003DE32A /* Debug */,
+				2BEB6FCC2DF3A160003DE32A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2BEB6FCD2DF3A160003DE32A /* Build configuration list for PBXNativeTarget "DigitCardsUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2BEB6FCE2DF3A160003DE32A /* Debug */,
+				2BEB6FCF2DF3A160003DE32A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2BEB702B2DF46D39003DE32A /* XCRemoteSwiftPackageReference "opencv" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/opencv/opencv.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.11.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+	};
+	rootObject = 2BEB6F9C2DF3A15F003DE32A /* Project object */;
+}
