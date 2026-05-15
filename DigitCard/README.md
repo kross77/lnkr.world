@@ -1,50 +1,53 @@
-# Welcome to your Expo app 👋
+# DigitCard
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Expo-приложение для работы с **визитками / карточками**: универсальный клиент (iOS, Android, веб) на **Expo Router** с **development build** (`expo-dev-client`), чтобы подключать нативные модули вне ограничений Expo Go.
 
-## Get started
+## Стек
 
-1. Install dependencies
+| Область | Технологии |
+|--------|------------|
+| Фреймворк | Expo ~53, React 19, React Native 0.79 |
+| Навигация | Expo Router, нижние табы (`@react-navigation/bottom-tabs`) |
+| Медиа / UX | `expo-image`, `expo-blur`, `expo-haptics`, `expo-symbols` |
+| Нативные возможности | `expo-dev-client`, `react-native-ml-kit`, `react-native-webview` |
+| Качество кода | ESLint (`eslint-config-expo`), TypeScript ~5.8 |
 
-   ```bash
-   npm install
-   ```
+## Структура
 
-2. Start the app
+```
+DigitCard/
+├── app/
+│   ├── (tabs)/          # Вкладки: главный экран, explore
+│   ├── _layout.tsx
+│   └── +not-found.tsx
+├── components/          # ThemedText, Collapsible, UI-иконки
+├── hooks/               # useColorScheme и варианты под web
+├── constants/
+├── scripts/reset-project.js
+└── package.json
+```
 
-   ```bash
-   npx expo start
-   ```
+## Запуск
 
-In the output, you'll find options to open the app in a
+```bash
+cd DigitCard
+npm install
+npx expo start
+```
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- **Веб:** `npm run web` или `w` в терминале Expo.
+- **Нативные сборки с dev client:** `npm run ios` / `npm run android` (требуются Xcode / Android SDK и настроенный dev client).
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Подробнее про варианты запуска: [документация Expo](https://docs.expo.dev/).
 
-## Get a fresh project
+## Сброс к шаблону
 
-When you're ready, run:
+Чтобы вернуть «чистый» `app/` и перенести текущий код в `app-example`:
 
 ```bash
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Связь с репозиторием
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Рядом лежат нативный клиент **DCards** (React Native + Firebase), датасет **DigitCards** и приложение **lnkr** — см. [../README.md](../README.md).
